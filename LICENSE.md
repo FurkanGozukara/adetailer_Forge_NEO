@@ -1,3 +1,17 @@
+## SECourses notice
+
+SECourses keeps this copy for its Patreon members. The SECourses installers, presets, downloads and support for it come with the
+related Patreon post:
+https://www.patreon.com/posts/138694680
+
+For any question about using them, ask through the About page:
+https://furkangozukara.com/about/
+
+The code of the original project (https://github.com/Bing-su/adetailer)
+stays under the original text below, which is unchanged.
+
+---
+
                     GNU AFFERO GENERAL PUBLIC LICENSE
                        Version 3, 19 November 2007
 
